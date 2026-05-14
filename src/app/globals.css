@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-noem-white: #ffffff;
+  --color-noem-warm: #f7f5f1;
+  --color-noem-dark: #1a1a1a;
+  --color-noem-accent: #2c2a26;
+  --color-noem-walnut: #8b7355;
+  --color-noem-sand: #c4b8a5;
+  --color-noem-muted: #6b6b6b;
+  --color-noem-line: #e6e2dc;
+
+  --font-display: var(--font-cormorant), "Georgia", serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-noem-dark);
+  background-color: var(--color-noem-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Section rhythm */
+.section-padding {
+  padding-top: clamp(80px, 10vw, 160px);
+  padding-bottom: clamp(80px, 10vw, 160px);
+}
+
+/* Hairline divider */
+.hairline {
+  border-color: var(--color-noem-line);
+  border-top-width: 1px;
+}
+
+/* Display font utility */
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 24s linear infinite;
+}
+
+/* Draw line animation */
+@keyframes draw-line {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+/* Count up number style */
+.stat-number {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  color: var(--color-noem-accent);
+}
+
+/* Process step giant number */
+.step-number {
+  font-family: var(--font-display);
+  font-weight: 300;
+  color: var(--color-noem-accent);
+  opacity: 0.07;
+  line-height: 1;
+  user-select: none;
+  font-size: clamp(80px, 12vw, 160px);
+}
