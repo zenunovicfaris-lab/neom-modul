@@ -24,6 +24,7 @@ body {
   background-color: var(--color-noem-white);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
 }
 
 /* Section rhythm */
